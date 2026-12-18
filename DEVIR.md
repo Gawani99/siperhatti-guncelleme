@@ -120,4 +120,14 @@ Owner'dan beklenen kararlar: model ve ses için hazır paket ya da modelci kulla
 
 ## 10. 0.4.0 durumu
 
-(İş bitince doldurulacak.)
+0.4.0 (yapı 2) 18.12.2026'da yayınlandı; kaynak `Gawani99/siperhatti` deposunun `main` dalında.
+
+Yapılan: kodla üretilen insan oranlı piyade (gövde, kol, bacak, çizme, miğfer, teçhizat; üç ayrıntı düzeyi), iki tarafın 1939 üniforması (renkler veride, `gorunus` alanı; bkz. `MODLAMA.md`), silah modelleri, duruşlar, karakol, evler, duvar, kum torbası, orman, nehir, yol, şafak ışığı, yerde taraf halkası, Seçenekler'de "Basit görünüş" ve "Taraf rengi şeridi". Seçenekler sayfalarının boş açılma hatası düzeltildi.
+
+Doğrulama: `tests/run_all.sh` `GENEL: GEÇTİ` (görünüş sınamaları 647 kontrol). 526 askerde benzetim ortalaması 1,4 ms, görünüş güncellemesi 0,9 ms, 10 çizim çağrısı, yaklaşık 75 bin üçgen. Yayındaki 0.3.0 paketinden 0.4.0'a yükseltme penceresiz denendi (`tests/yukseltme_yerel.gd`). Mac'te pencereli ekran görüntüleri alındı ve bakıldı (`tests/` altındaki görüntü betiği, çıktı `build/ekran/`).
+
+Görülmeyen: Windows'ta hiçbir şey. Gerçek kare hızı, Windows sürücüsünde gölgelendiriciler, animasyonun akıcılığı, ayrıntı düzeyi geçişleri.
+
+Bilinen kusurlar: askerler düşük poligonlu ve köşeli, yüz çok basit, yakın planda yapay; nöbetçi kulübesi fazla parlak; Seçenekler'de işaretsiz onay kutusu zor görünüyor; zafer/yenilgi ve duraklatma ekranlarının görünüşüne bakılmadı. Owner daha iyi model istiyor; seçenekler: Blender ile betikten model (iskelet, animasyon, doku), hazır model paketi ya da modelci. Karar owner'da.
+
+Tuzak: `build/` klasörü pakete girmemeli. `build/.gdignore` ve dışa aktarma dışlama süzgeci bunu sağlar; bir kez ekran görüntüleri pakete girip 200 KB'lık paketi 21 MB yaptı. Paket boyutunu her yayında denetle.
