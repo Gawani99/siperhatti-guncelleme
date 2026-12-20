@@ -1,9 +1,31 @@
 {
- "surum": "0.4.0",
- "yapi": 2,
- "pck": "SiperHatti-2.pck",
- "boyut": 276896,
- "sha256": "9a9fe77f5028853ad877c8c86c9440c0b65c43c88816c220367476381590fdb6",
- "motor": "4.8",
- "not": "Yeni görünüş: piyade modelleri, 1939 üniformaları ve teçhizat, silahlar, karakol, evler, orman, nehir; okunurluk ve seçenekler düzeltmeleri."
+ "surum": "0.5.0",
+ "yapi": 3,
+ "pck": "SiperHatti-3.pck",
+ "boyut": 317449976,
+ "sha256": "a071206cbb1ba279dd0bb02da62f06e6cc4d1234219b0391796f4eb447bbb0bc",
+ "motor": "4.8-p1",
+ "not": "Yeni silahlar (müze fotoğraflarına göre, dokulu), askerler birim ve başlığa göre, kütük köy evleri, beton sığınak, yıkılan köprü, yeni oyun içi gösterge ve Flak emirleri, uzun Bölüm 1, Bölüm 2 ve 3 taslakları, parçalı güncelleme.",
+ "parcalar": [
+  {
+   "ad": "SiperHatti-3.p01",
+   "boyut": 95000000,
+   "sha256": "d432cefbedc4580f79bfefb4e5bb437f685eaa005e396420f115331ce51d7049"
+  },
+  {
+   "ad": "SiperHatti-3.p02",
+   "boyut": 95000000,
+   "sha256": "7b51028502630a7d89b5f22095b8fa91224d40c54c3118fbd306563c1e68a6c4"
+  },
+  {
+   "ad": "SiperHatti-3.p03",
+   "boyut": 95000000,
+   "sha256": "66cc3de3b64c6743aafb6801613a65b18fa2ed2253b85f1080fe7d0761cfd73f"
+  },
+  {
+   "ad": "SiperHatti-3.p04",
+   "boyut": 32449976,
+   "sha256": "f76a14424960fc5241e5c19ae41006f9dcbab313ffa3488239a1dfcda2eb5d0b"
+  }
+ ]
 }
